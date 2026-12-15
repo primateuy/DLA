@@ -1,0 +1,541 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* eh_mcp_server
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-01 10:16+0000\n"
+"PO-Revision-Date: 2026-07-01 10:16+0000\n"
+"Last-Translator: ERP Heritage <info@erpheritage.com.au>\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__generated_key
+msgid "API Key"
+msgstr "एपीआई कुंजी"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Access"
+msgstr "ऐक्सेस"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__active
+msgid "Active"
+msgstr "ऐक्टिव"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_create
+msgid "Allow Create"
+msgstr "बनाने की अनुमति दें"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_unlink
+msgid "Allow Delete"
+msgstr "हटाने की अनुमति दें"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_read
+msgid "Allow Read"
+msgstr "पढ़ने की अनुमति दें"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_write
+msgid "Allow Update"
+msgstr "अपडेट की अनुमति दें"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_form
+msgid "Allowed Operations"
+msgstr "अनुमत संचालन"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Audit Logging"
+msgstr "ऑडिट लॉगिंग"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__auth_failure
+msgid "Authentication Failure"
+msgstr "प्रमाणीकरण विफलता"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__auth_success
+msgid "Authentication Success"
+msgstr "प्रमाणीकरण सफल"
+
+#. module: eh_mcp_server
+#: model:res.groups,comment:eh_mcp_server.group_mcp_admin
+msgid "Can configure MCP settings, enabled models, keys, and logs."
+msgstr "MCP सेटिंग्स, सक्षम मॉडल, कुंजियाँ और लॉग कॉन्फ़िगर कर सकता है।"
+
+#. module: eh_mcp_server
+#: model:res.groups,comment:eh_mcp_server.group_mcp_user
+msgid "Can use MCP-enabled features. Cannot configure MCP."
+msgstr "MCP-सक्षम सुविधाओं का उपयोग कर सकता है। MCP कॉन्फ़िगर नहीं कर सकता।"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__client_capabilities
+msgid "Client Capabilities"
+msgstr "क्लाइंट क्षमताएं"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__client_name
+msgid "Client Name"
+msgstr "क्लाइंट नाम"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__client_version
+msgid "Client Version"
+msgstr "क्लाइंट संस्करण"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Close"
+msgstr "बंद करें"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_res_config_settings
+msgid "Config Settings"
+msgstr "कॉन्फ़िगरेशन सेटिंग"
+
+#. module: eh_mcp_server
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_settings
+msgid "Configuration"
+msgstr "कॉन्फ़िगरेशन"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_connect_wizard
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_connect
+msgid "Connect AI Assistant"
+msgstr "AI असिस्टेंट कनेक्ट करें"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Connect an AI Assistant"
+msgstr "एक AI असिस्टेंट कनेक्ट करें"
+
+#. module: eh_mcp_server
+#. odoo-python
+#: code:addons/eh_mcp_server/wizard/mcp_connect_wizard.py:0
+msgid ""
+"Copy this key now. It is shown once. Point your MCP client at the endpoint "
+"URL above and send this key as an Authorization: Bearer header (or X-API-"
+"Key). The key carries your user's permissions."
+msgstr ""
+"इस कुंजी को अभी प्रतिलिपि करें। यह एक बार ही दिखाई जाती है। अपने MCP क्लाइंट"
+" को ऊपर दिए गए एंडपॉइंट URL पर इंगित करें और इस कुंजी को Authorization: "
+"Bearer हेडर (या X-API-Key) के रूप में भेजें। यह कुंजी आपके उपयोगकर्ता की "
+"अनुमतियाँ धारण करती है।"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__count
+msgid "Count"
+msgstr "काउंट"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__create_uid
+msgid "Created by"
+msgstr "इन्होंने बनाया"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__create_date
+msgid "Created on"
+msgstr "इस तारीख को बनाया गया"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_default_limit
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Default Record Limit"
+msgstr "डिफ़ॉल्ट रिकॉर्ड सीमा"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__display_name
+msgid "Display Name"
+msgstr "डिस्प्ले का नाम"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__duration_ms
+msgid "Duration Ms"
+msgstr "अवधि Ms"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_enable_logging
+msgid "Enable Audit Logging"
+msgstr "ऑडिट लॉगिंग सक्षम करें"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_enabled
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Enable MCP Server"
+msgstr "MCP सर्वर सक्षम करें"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_enabled_model
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_enabled_models
+msgid "Enabled Models"
+msgstr "सक्षम मॉडल"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__endpoint
+msgid "Endpoint"
+msgstr "एंडपॉइंट"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_mcp_rate_counter__window_start
+msgid "Epoch minute bucket"
+msgstr "Epoch मिनट बकेट"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__error
+msgid "Error"
+msgstr "त्रुटि!"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__error_code
+msgid "Error Code"
+msgstr "त्रुटि कोड"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__error_message
+msgid "Error Message"
+msgstr "त्रुटि संदेश"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "Errors"
+msgstr "त्रुटियाँ"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__event_type
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "Event Type"
+msgstr "इवेंट टाइप"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__expiration_date
+msgid "Expiration (optional)"
+msgstr "समाप्ति (वैकल्पिक)"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Generate Key"
+msgstr "कुंजी उत्पन्न करें"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Generated Key"
+msgstr "जनरेट की गई कुंजी"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__id
+msgid "ID"
+msgstr "आईडी"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__ip_address
+msgid "Ip Address"
+msgstr "IP पता"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_mcp_session__client_capabilities
+msgid "JSON of the client's declared capabilities"
+msgstr "क्लाइंट की घोषित क्षमताओं का JSON"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__name
+msgid "Key Label"
+msgstr "कुंजी लेबल"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__last_seen
+msgid "Last Seen"
+msgstr "अंतिम बार देखा गया"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__write_uid
+msgid "Last Updated by"
+msgstr "इन्होंने आखिरी बार अपडेट किया"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__write_date
+msgid "Last Updated on"
+msgstr "आखिरी बार अपडेट हुआ"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Limits"
+msgstr "सीमाएँ"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__log_level
+msgid "Log Level"
+msgstr "लॉग स्तर"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_log_retention_days
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Log Retention (days)"
+msgstr "लॉग प्रतिधारण (दिन)"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_log
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_logs
+msgid "Logs"
+msgstr "लॉग्स"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_log
+msgid "MCP Activity Log"
+msgstr "MCP गतिविधि लॉग"
+
+#. module: eh_mcp_server
+#: model:res.groups,name:eh_mcp_server.group_mcp_admin
+msgid "MCP Administrator"
+msgstr "MCP प्रशासक"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_connect_wizard
+msgid "MCP Connect Wizard"
+msgstr "MCP कनेक्ट विज़ार्ड"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_enabled_model
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_form
+msgid "MCP Enabled Model"
+msgstr "MCP सक्षम मॉडल"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_list
+msgid "MCP Enabled Models"
+msgstr "MCP सक्षम मॉडल"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__server_url
+msgid "MCP Endpoint"
+msgstr "MCP एंडपॉइंट"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_list
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "MCP Logs"
+msgstr "MCP लॉग"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_rate_counter
+msgid "MCP Rate Counter"
+msgstr "MCP दर काउंटर"
+
+#. module: eh_mcp_server
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_root
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "MCP Server"
+msgstr "MCP सर्वर"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_session
+msgid "MCP Session"
+msgstr "MCP सत्र"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_session_list
+msgid "MCP Sessions"
+msgstr "MCP सत्र"
+
+#. module: eh_mcp_server
+#: model:res.groups,name:eh_mcp_server.group_mcp_user
+msgid "MCP User"
+msgstr "MCP उपयोगकर्ता"
+
+#. module: eh_mcp_server
+#: model:ir.actions.server,name:eh_mcp_server.cron_mcp_log_cleanup_ir_actions_server
+msgid "MCP: Log Cleanup"
+msgstr "MCP: लॉग सफाई"
+
+#. module: eh_mcp_server
+#: model:ir.actions.server,name:eh_mcp_server.cron_mcp_rate_counter_gc_ir_actions_server
+msgid "MCP: Rate Counter Cleanup"
+msgstr "MCP: दर काउंटर सफाई"
+
+#. module: eh_mcp_server
+#: model:ir.actions.server,name:eh_mcp_server.cron_mcp_session_gc_ir_actions_server
+msgid "MCP: Session Cleanup"
+msgstr "MCP: सत्र सफाई"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Master switch for the /mcp endpoint."
+msgstr "/mcp एंडपॉइंट के लिए मुख्य स्विच।"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_res_config_settings__eh_mcp_enabled
+msgid "Master switch. When off, the /mcp endpoint denies all access."
+msgstr "मुख्य स्विच। बंद होने पर, /mcp एंडपॉइंट सभी पहुँच अस्वीकार करता है।"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_max_limit
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Maximum Record Limit"
+msgstr "अधिकतम रिकॉर्ड सीमा"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__model_id
+msgid "Model"
+msgstr "मॉडल"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__model_name
+msgid "Model Name"
+msgstr "मॉडल नाम"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__instructions
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__notes
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_form
+msgid "Notes"
+msgstr "नोट्स"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__operation
+msgid "Operation"
+msgstr "ऑपरेशन"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_res_config_settings__eh_mcp_rate_limit
+msgid "Per-key request ceiling. Enforcement lands in Phase 1."
+msgstr "प्रति कुंजी अनुरोध सीमा। प्रवर्तन चरण 1 में आता है।"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__permission_denied
+msgid "Permission Denied"
+msgstr "अनुमति अस्वीकृत"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__protocol_version
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__protocol_version
+msgid "Protocol Version"
+msgstr "प्रोटोकॉल संस्करण"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_mcp_session__log_level
+msgid "RFC 5424 minimum level for log notifications"
+msgstr "लॉग सूचनाओं के लिए RFC 5424 न्यूनतम स्तर"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__rate_limit
+msgid "Rate Limit Exceeded"
+msgstr "दर सीमा पार हो गई"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Record every MCP call."
+msgstr "प्रत्येक MCP कॉल दर्ज करें।"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_rate_limit
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Requests per Minute"
+msgstr "प्रति मिनट अनुरोध"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Retention"
+msgstr "प्रतिधारण"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__session_id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__session_id
+msgid "Session"
+msgstr "सत्र"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_session_idle_minutes
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Session Idle Timeout (minutes)"
+msgstr "सत्र निष्क्रिय टाइमआउट (मिनट)"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_session
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_sessions
+msgid "Sessions"
+msgstr "सेशन"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_config_settings
+msgid "Settings"
+msgstr "कॉन्फ़िगरेशन"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__model_name
+msgid "Technical Name"
+msgstr "तकनीकी नाम"
+
+#. module: eh_mcp_server
+#. odoo-python
+#: code:addons/eh_mcp_server/models/mcp_enabled_model.py:0
+msgid "This model is already enabled for MCP access."
+msgstr "यह मॉडल पहले से ही MCP एक्सेस के लिए सक्षम है।"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "Tool"
+msgstr "उपकरण"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__tool_call
+msgid "Tool Call"
+msgstr "टूल कॉल"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__tool_name
+msgid "Tool Name"
+msgstr "टूल नाम"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__user_id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__user_id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__user_id
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "User"
+msgstr "उपयोगकर्ता"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_res_users_apikeys
+msgid "Users API Keys"
+msgstr "यूज़र API कीज़"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__window_start
+msgid "Window Start"
+msgstr "विंडो प्रारंभ"
