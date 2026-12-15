@@ -1,0 +1,32 @@
+# Part of the EH MCP Server line by ERP Heritage.
+{
+    'post_init_hook': 'post_init_hook',
+    'name': 'MCP Server (Native)',
+    'version': '17.0.1.0.0',
+    'category': 'Productivity',
+    'summary': 'Free native MCP server for Odoo: connect any MCP AI assistant directly to Odoo with a scoped API key, no local bridge, full Model Context Protocol support, tools, resources, prompts, per-model permissions, audit log and rate limiting, on Odoo 16 17 18 19.',
+    'description': "A native Model Context Protocol server built into Odoo. AI assistants that speak MCP connect directly to a single endpoint at /mcp with a dedicated scoped API key, so there is no separate local process to install or maintain. The protocol is implemented to the current published specification and verified against the reference inspector: capability negotiation, tools with structured output and annotations, resources with real query parameters, prompts with argument completion, pagination, progress, cancellation, and two-tier errors. Access is default-deny and enforced on top of Odoo's own access rights and record rules: an administrator chooses exactly which models and operations are exposed, every call is authenticated and audited, and a database-backed rate limiter stays correct across worker processes. One codebase installs on Odoo 16, 17, 18 and 19.",
+    'author': 'ERP Heritage',
+    'website': 'https://erpheritage.com.au',
+    'license': 'OPL-1',
+    'depends': ['base', 'mail', 'bus'],
+    'data': [
+        'security/eh_mcp_security.xml',
+        'security/ir.model.access.csv',
+        'data/ir_cron.xml',
+        'wizard/mcp_connect_wizard_views.xml',
+        'views/mcp_enabled_model_views.xml',
+        'views/mcp_session_views.xml',
+        'views/mcp_log_views.xml',
+        'views/res_config_settings_views.xml',
+        'views/mcp_menus.xml',
+    ],
+    'application': True,
+    'installable': True,
+    'images': [
+        'static/description/banner.gif',
+        'static/description/mcp_19_enabled_models.png',
+        'static/description/mcp_19_connect.png',
+        'static/description/mcp_19_logs.png',
+    ],
+}

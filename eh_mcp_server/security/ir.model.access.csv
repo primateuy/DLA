@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mcp_enabled_model_admin,mcp.enabled.model admin,model_mcp_enabled_model,group_mcp_admin,1,1,1,1
+access_mcp_enabled_model_user,mcp.enabled.model user,model_mcp_enabled_model,group_mcp_user,1,0,0,0
+access_mcp_session_admin,mcp.session admin,model_mcp_session,group_mcp_admin,1,1,1,1
+access_mcp_log_admin,mcp.log admin,model_mcp_log,group_mcp_admin,1,1,1,1
+access_mcp_rate_counter_admin,mcp.rate.counter admin,model_mcp_rate_counter,group_mcp_admin,1,1,1,1
+access_mcp_connect_wizard_user,mcp.connect.wizard user,model_mcp_connect_wizard,group_mcp_user,1,1,1,1
+access_ir_model_mcp_admin,ir.model mcp admin,base.model_ir_model,group_mcp_admin,1,0,0,0
