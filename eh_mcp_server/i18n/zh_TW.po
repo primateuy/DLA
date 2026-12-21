@@ -1,0 +1,539 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* eh_mcp_server
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-01 10:16+0000\n"
+"PO-Revision-Date: 2026-07-01 10:16+0000\n"
+"Last-Translator: ERP Heritage <info@erpheritage.com.au>\n"
+"Language-Team: Chinese (Traditional)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__generated_key
+msgid "API Key"
+msgstr "API 金鑰"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Access"
+msgstr "存取"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__active
+msgid "Active"
+msgstr "啟用"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_create
+msgid "Allow Create"
+msgstr "允許建立"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_unlink
+msgid "Allow Delete"
+msgstr "允許刪除"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_read
+msgid "Allow Read"
+msgstr "允許讀取"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__allow_write
+msgid "Allow Update"
+msgstr "允許更新"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_form
+msgid "Allowed Operations"
+msgstr "允許的操作"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Audit Logging"
+msgstr "稽核日誌記錄"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__auth_failure
+msgid "Authentication Failure"
+msgstr "驗證失敗"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__auth_success
+msgid "Authentication Success"
+msgstr "驗證成功"
+
+#. module: eh_mcp_server
+#: model:res.groups,comment:eh_mcp_server.group_mcp_admin
+msgid "Can configure MCP settings, enabled models, keys, and logs."
+msgstr "可以設定 MCP 設定、已啟用的模型、金鑰和日誌。"
+
+#. module: eh_mcp_server
+#: model:res.groups,comment:eh_mcp_server.group_mcp_user
+msgid "Can use MCP-enabled features. Cannot configure MCP."
+msgstr "可以使用啟用 MCP 的功能。無法設定 MCP。"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__client_capabilities
+msgid "Client Capabilities"
+msgstr "客戶端功能"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__client_name
+msgid "Client Name"
+msgstr "客戶端名稱"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__client_version
+msgid "Client Version"
+msgstr "客戶端版本"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Close"
+msgstr "關閉"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_res_config_settings
+msgid "Config Settings"
+msgstr "配置設定"
+
+#. module: eh_mcp_server
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_settings
+msgid "Configuration"
+msgstr "配置"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_connect_wizard
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_connect
+msgid "Connect AI Assistant"
+msgstr "連接 AI 助理"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Connect an AI Assistant"
+msgstr "連接一個 AI 助理"
+
+#. module: eh_mcp_server
+#. odoo-python
+#: code:addons/eh_mcp_server/wizard/mcp_connect_wizard.py:0
+msgid ""
+"Copy this key now. It is shown once. Point your MCP client at the endpoint "
+"URL above and send this key as an Authorization: Bearer header (or X-API-"
+"Key). The key carries your user's permissions."
+msgstr ""
+"立即複製此金鑰。它僅顯示一次。將您的 MCP 用戶端指向上方的端點 URL，並將此金鑰作為 Authorization: Bearer 標頭（或 "
+"X-API-Key）傳送。該金鑰帶有您使用者的權限。"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__count
+msgid "Count"
+msgstr "個數"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__create_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__create_uid
+msgid "Created by"
+msgstr "建立人員"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__create_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__create_date
+msgid "Created on"
+msgstr "建立於"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_default_limit
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Default Record Limit"
+msgstr "預設記錄限制"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__display_name
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__display_name
+msgid "Display Name"
+msgstr "顯示名稱"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__duration_ms
+msgid "Duration Ms"
+msgstr "持續毫秒數"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_enable_logging
+msgid "Enable Audit Logging"
+msgstr "啟用稽核日誌記錄"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_enabled
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Enable MCP Server"
+msgstr "啟用 MCP 伺服器"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_enabled_model
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_enabled_models
+msgid "Enabled Models"
+msgstr "已啟用的模型"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__endpoint
+msgid "Endpoint"
+msgstr "端點"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_mcp_rate_counter__window_start
+msgid "Epoch minute bucket"
+msgstr "Epoch 分鐘桶"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__error
+msgid "Error"
+msgstr "錯誤"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__error_code
+msgid "Error Code"
+msgstr "錯誤代碼"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__error_message
+msgid "Error Message"
+msgstr "錯誤訊息"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "Errors"
+msgstr "錯誤"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__event_type
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "Event Type"
+msgstr "活動類型"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__expiration_date
+msgid "Expiration (optional)"
+msgstr "到期時間（選填）"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Generate Key"
+msgstr "產生金鑰"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_connect_wizard_form
+msgid "Generated Key"
+msgstr "產生的金鑰"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__id
+msgid "ID"
+msgstr "識別號"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__ip_address
+msgid "Ip Address"
+msgstr "IP 位址"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_mcp_session__client_capabilities
+msgid "JSON of the client's declared capabilities"
+msgstr "用戶端已宣告能力的 JSON"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__name
+msgid "Key Label"
+msgstr "金鑰標籤"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__last_seen
+msgid "Last Seen"
+msgstr "最後上線"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__write_uid
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__write_uid
+msgid "Last Updated by"
+msgstr "最後更新者"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__write_date
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__write_date
+msgid "Last Updated on"
+msgstr "最後更新於"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Limits"
+msgstr "限額"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__log_level
+msgid "Log Level"
+msgstr "日誌層級"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_log_retention_days
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Log Retention (days)"
+msgstr "日誌保留（天）"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_log
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_logs
+msgid "Logs"
+msgstr "紀錄"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_log
+msgid "MCP Activity Log"
+msgstr "MCP 活動記錄"
+
+#. module: eh_mcp_server
+#: model:res.groups,name:eh_mcp_server.group_mcp_admin
+msgid "MCP Administrator"
+msgstr "MCP 管理員"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_connect_wizard
+msgid "MCP Connect Wizard"
+msgstr "MCP 連線精靈"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_enabled_model
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_form
+msgid "MCP Enabled Model"
+msgstr "已啟用 MCP 的模型"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_list
+msgid "MCP Enabled Models"
+msgstr "已啟用 MCP 的模型"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__server_url
+msgid "MCP Endpoint"
+msgstr "MCP 端點"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_list
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "MCP Logs"
+msgstr "MCP 記錄"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_rate_counter
+msgid "MCP Rate Counter"
+msgstr "MCP 速率計數器"
+
+#. module: eh_mcp_server
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_root
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "MCP Server"
+msgstr "MCP 伺服器"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_mcp_session
+msgid "MCP Session"
+msgstr "MCP 工作階段"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_session_list
+msgid "MCP Sessions"
+msgstr "MCP 工作階段"
+
+#. module: eh_mcp_server
+#: model:res.groups,name:eh_mcp_server.group_mcp_user
+msgid "MCP User"
+msgstr "MCP 使用者"
+
+#. module: eh_mcp_server
+#: model:ir.actions.server,name:eh_mcp_server.cron_mcp_log_cleanup_ir_actions_server
+msgid "MCP: Log Cleanup"
+msgstr "MCP：記錄清理"
+
+#. module: eh_mcp_server
+#: model:ir.actions.server,name:eh_mcp_server.cron_mcp_rate_counter_gc_ir_actions_server
+msgid "MCP: Rate Counter Cleanup"
+msgstr "MCP：速率計數器清理"
+
+#. module: eh_mcp_server
+#: model:ir.actions.server,name:eh_mcp_server.cron_mcp_session_gc_ir_actions_server
+msgid "MCP: Session Cleanup"
+msgstr "MCP：工作階段清理"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Master switch for the /mcp endpoint."
+msgstr "/mcp 端點的主開關。"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_res_config_settings__eh_mcp_enabled
+msgid "Master switch. When off, the /mcp endpoint denies all access."
+msgstr "主開關。關閉時，/mcp 端點拒絕所有存取。"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_max_limit
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Maximum Record Limit"
+msgstr "最大記錄限制"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__model_id
+msgid "Model"
+msgstr "模型"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__model_name
+msgid "Model Name"
+msgstr "模型名稱"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_connect_wizard__instructions
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__notes
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_enabled_model_form
+msgid "Notes"
+msgstr "備註"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__operation
+msgid "Operation"
+msgstr "製程"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_res_config_settings__eh_mcp_rate_limit
+msgid "Per-key request ceiling. Enforcement lands in Phase 1."
+msgstr "每個金鑰的請求上限。強制執行將在第 1 階段落地。"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__permission_denied
+msgid "Permission Denied"
+msgstr "權限遭拒"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__protocol_version
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__protocol_version
+msgid "Protocol Version"
+msgstr "協定版本"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,help:eh_mcp_server.field_mcp_session__log_level
+msgid "RFC 5424 minimum level for log notifications"
+msgstr "日誌通知的 RFC 5424 最低等級"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__rate_limit
+msgid "Rate Limit Exceeded"
+msgstr "超出速率限制"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Record every MCP call."
+msgstr "記錄每一次 MCP 呼叫。"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_rate_limit
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Requests per Minute"
+msgstr "每分鐘請求數"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Retention"
+msgstr "保留"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__session_id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__session_id
+msgid "Session"
+msgstr "作業階段"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_res_config_settings__eh_mcp_session_idle_minutes
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.res_config_settings_view_form
+msgid "Session Idle Timeout (minutes)"
+msgstr "工作階段閒置逾時（分鐘）"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_session
+#: model:ir.ui.menu,name:eh_mcp_server.menu_mcp_sessions
+msgid "Sessions"
+msgstr "對話視窗"
+
+#. module: eh_mcp_server
+#: model:ir.actions.act_window,name:eh_mcp_server.action_mcp_config_settings
+msgid "Settings"
+msgstr "設定"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_enabled_model__model_name
+msgid "Technical Name"
+msgstr "技術名稱"
+
+#. module: eh_mcp_server
+#. odoo-python
+#: code:addons/eh_mcp_server/models/mcp_enabled_model.py:0
+msgid "This model is already enabled for MCP access."
+msgstr "此模型已啟用 MCP 存取。"
+
+#. module: eh_mcp_server
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "Tool"
+msgstr "工具"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields.selection,name:eh_mcp_server.selection__mcp_log__event_type__tool_call
+msgid "Tool Call"
+msgstr "工具呼叫"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__tool_name
+msgid "Tool Name"
+msgstr "工具名稱"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_log__user_id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__user_id
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_session__user_id
+#: model_terms:ir.ui.view,arch_db:eh_mcp_server.mcp_log_search
+msgid "User"
+msgstr "使用者"
+
+#. module: eh_mcp_server
+#: model:ir.model,name:eh_mcp_server.model_res_users_apikeys
+msgid "Users API Keys"
+msgstr "用戶 API密鑰"
+
+#. module: eh_mcp_server
+#: model:ir.model.fields,field_description:eh_mcp_server.field_mcp_rate_counter__window_start
+msgid "Window Start"
+msgstr "視窗開始"

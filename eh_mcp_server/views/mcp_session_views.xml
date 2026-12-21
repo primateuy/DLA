@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mcp_session_list" model="ir.ui.view">
+        <field name="name">mcp.session.list</field>
+        <field name="model">mcp.session</field>
+        <field name="arch" type="xml">
+            <tree string="MCP Sessions" create="false" edit="false">
+                <field name="session_id"/>
+                <field name="user_id"/>
+                <field name="protocol_version"/>
+                <field name="client_name"/>
+                <field name="client_version"/>
+                <field name="last_seen"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_mcp_session" model="ir.actions.act_window">
+        <field name="name">Sessions</field>
+        <field name="res_model">mcp.session</field>
+        <field name="view_mode">tree</field>
+    </record>
+</odoo>

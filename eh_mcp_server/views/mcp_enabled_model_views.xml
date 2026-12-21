@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mcp_enabled_model_list" model="ir.ui.view">
+        <field name="name">mcp.enabled.model.list</field>
+        <field name="model">mcp.enabled.model</field>
+        <field name="arch" type="xml">
+            <tree string="MCP Enabled Models">
+                <field name="model_id"/>
+                <field name="model_name"/>
+                <field name="allow_read"/>
+                <field name="allow_create"/>
+                <field name="allow_write"/>
+                <field name="allow_unlink"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="mcp_enabled_model_form" model="ir.ui.view">
+        <field name="name">mcp.enabled.model.form</field>
+        <field name="model">mcp.enabled.model</field>
+        <field name="arch" type="xml">
+            <form string="MCP Enabled Model">
+                <sheet>
+                    <group>
+                        <field name="model_id"/>
+                        <field name="model_name"/>
+                        <field name="active"/>
+                    </group>
+                    <group name="mcp_ops" string="Allowed Operations">
+                        <field name="allow_read"/>
+                        <field name="allow_create"/>
+                        <field name="allow_write"/>
+                        <field name="allow_unlink"/>
+                    </group>
+                    <group string="Notes">
+                        <field name="notes" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mcp_enabled_model" model="ir.actions.act_window">
+        <field name="name">Enabled Models</field>
+        <field name="res_model">mcp.enabled.model</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

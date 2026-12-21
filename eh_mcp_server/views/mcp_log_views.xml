@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mcp_log_list" model="ir.ui.view">
+        <field name="name">mcp.log.list</field>
+        <field name="model">mcp.log</field>
+        <field name="arch" type="xml">
+            <tree string="MCP Logs" create="false" edit="false">
+                <field name="create_date"/>
+                <field name="event_type"/>
+                <field name="user_id"/>
+                <field name="tool_name"/>
+                <field name="model_name"/>
+                <field name="operation"/>
+                <field name="duration_ms"/>
+                <field name="error_message"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="mcp_log_search" model="ir.ui.view">
+        <field name="name">mcp.log.search</field>
+        <field name="model">mcp.log</field>
+        <field name="arch" type="xml">
+            <search string="MCP Logs">
+                <field name="user_id"/>
+                <field name="tool_name"/>
+                <field name="model_name"/>
+                <filter name="errors" string="Errors" domain="[('event_type','in',['error','permission_denied','auth_failure','rate_limit'])]"/>
+                <separator/>
+                <filter name="g_event" string="Event Type" context="{'group_by':'event_type'}"/>
+                <filter name="g_user" string="User" context="{'group_by':'user_id'}"/>
+                <filter name="g_tool" string="Tool" context="{'group_by':'tool_name'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_mcp_log" model="ir.actions.act_window">
+        <field name="name">Logs</field>
+        <field name="res_model">mcp.log</field>
+        <field name="view_mode">tree</field>
+        <field name="search_view_id" ref="mcp_log_search"/>
+    </record>
+</odoo>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="cron_mcp_session_gc" model="ir.cron">
+            <field name="name">MCP: Session Cleanup</field>
+            <field name="model_id" ref="model_mcp_session"/>
+            <field name="state">code</field>
+            <field name="code">model.gc()</field>
+            <field name="interval_number">1</field>
+            <field name="interval_type">hours</field>
+            <field name="active" eval="True"/>
+        </record>
+
+        <record id="cron_mcp_rate_counter_gc" model="ir.cron">
+            <field name="name">MCP: Rate Counter Cleanup</field>
+            <field name="model_id" ref="model_mcp_rate_counter"/>
+            <field name="state">code</field>
+            <field name="code">model.gc()</field>
+            <field name="interval_number">15</field>
+            <field name="interval_type">minutes</field>
+            <field name="active" eval="True"/>
+        </record>
+
+        <record id="cron_mcp_log_cleanup" model="ir.cron">
+            <field name="name">MCP: Log Cleanup</field>
+            <field name="model_id" ref="model_mcp_log"/>
+            <field name="state">code</field>
+            <field name="code">model.cleanup()</field>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="active" eval="True"/>
+        </record>
+    </data>
+</odoo>

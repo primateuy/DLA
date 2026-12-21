@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mcp_connect_wizard_form" model="ir.ui.view">
+        <field name="name">mcp.connect.wizard.form</field>
+        <field name="model">mcp.connect.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Connect an AI Assistant">
+                <group>
+                    <field name="server_url" readonly="1"/>
+                    <field name="name"/>
+                    <field name="expiration_date"/>
+                </group>
+                <group string="Generated Key">
+                    <field name="generated_key" readonly="1"/>
+                </group>
+                <!-- Full width, so the guidance uses the whole dialog rather than
+                     wrapping inside a narrow field column. -->
+                <div class="alert alert-info" role="alert" style="margin-top:8px;">
+                    <field name="instructions" nolabel="1" readonly="1"/>
+                </div>
+                <footer>
+                    <button name="action_generate" type="object" string="Generate Key"
+                            class="btn-primary"/>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mcp_connect_wizard" model="ir.actions.act_window">
+        <field name="name">Connect AI Assistant</field>
+        <field name="res_model">mcp.connect.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
